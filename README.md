@@ -1,6 +1,6 @@
-# Build a Completely Free OpenClaw AI Agent on Linux with Ollama + Telegram
+# Local OpenClaw AI Agent on Linux with Ollama and Telegram
 
-A practical field guide for building a local AI agent stack on Linux using OpenClaw, Ollama, Telegram and workflow automation.
+A practical field guide for building a local AI agent stack on Linux using OpenClaw, Ollama, Telegram and workflow automation. Local inference can avoid paid model APIs; external provider terms, quotas and infrastructure costs may vary.
 
 This guide is based on real deployment work, debugging, failures, validation and security checks.
 
@@ -365,3 +365,6 @@ Real-world testing is more valuable than theoretical recommendations.
 
 Some optimization suggestions remain future work and require validation inside the actual environment.
 
+## Community and contributions
+
+Share version-specific installation reports and reproducible integration fixes. Never include tokens or private configuration. Open a GitHub issue with relevant versions, expected behavior and reproducible steps, where applicable. If this repository is useful to your work, consider starring it.
